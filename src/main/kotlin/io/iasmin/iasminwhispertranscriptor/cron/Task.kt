@@ -34,7 +34,7 @@ class Task(
         val audioDir = Paths.get(whisperAudios)
         val transcriptDir = Paths.get(whisperTranscripts)
 
-        logger.info("Iniciando limpeza diária de áudios e transcrições antigas (>48h)")
+        logger.info("Iniciando limpeza diária de áudios e transcrições antigas (>48h) ")
         var deletedCount = 0
         deletedCount += deleteOlderThan(audioDir, now, plus48h)
         deletedCount += deleteOlderThan(transcriptDir, now, plus48h)
